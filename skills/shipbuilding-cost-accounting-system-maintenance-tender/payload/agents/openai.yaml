@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "造船成本核算信息系统维护招投标商机"
+display_name_en: "Shipbuilding Cost Accounting System Maintenance Tenders"
+short_description: "搜索造船成本核算信息系统维护招中标并标注证据"
+description: "搜索造船成本核算信息系统维护公告，区分船舶维修及一般财务服务并保留依据。"
+default_prompt: "使用 $shipbuilding-cost-accounting-system-maintenance-tender 搜索造船成本核算信息系统维护招投标商机，默认合并招标和中标首页并保留原文依据。"
+examples_zh:
+  - "查全国近30天造船成本核算信息系统维护的招标和中标公告，先展示第一页。"
+  - "查广东近30天造船成本核算信息系统维护招标公告，标明系统和维护范围的匹配依据。"
+  - "核验我提供的公告，区分造船成本核算信息系统维护与船舶维修或一般财务服务。"
+examples_en:
+  - "Find nationwide shipbuilding cost accounting information system maintenance tenders and awards from the last 30 days, starting with page one."
+  - "Find Guangdong shipbuilding cost accounting information system maintenance tenders with matching evidence."
+  - "Review my notice and distinguish shipbuilding cost accounting system maintenance from ship repair or general accounting services."
+interface:
+  display_name: "造船成本核算信息系统维护招投标商机"
+  short_description: "搜索造船成本核算信息系统维护招中标并标注证据"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $shipbuilding-cost-accounting-system-maintenance-tender 搜索造船成本核算信息系统维护招投标商机，默认合并招标和中标首页并保留原文依据。"
